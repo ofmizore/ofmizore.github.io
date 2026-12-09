@@ -242,8 +242,7 @@ img{display:block;max-width:100%}
 @media (max-width:900px){
   .p-hero{grid-template-columns:1fr;min-height:auto;padding-top:84px}
   .p-hero .key{order:-1}
-  .p-hero dl{grid-template-columns:repeat(2,auto)}
-  .p-hero dd{grid-row:auto}
+  .p-hero dl{grid-template-columns:repeat(3,auto);gap:4px 22px}
   .cols,.role{grid-template-columns:1fr}
   .g-3,.g-4v{grid-template-columns:repeat(2,minmax(0,1fr))}
   .g-5{grid-template-columns:repeat(3,minmax(0,1fr))}
