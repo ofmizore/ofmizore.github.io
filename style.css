@@ -252,3 +252,4 @@ img{display:block;max-width:100%}
   .p-stats div:nth-child(odd){padding-left:0!important}
 }
 @media (max-width:620px){ .g-2{grid-template-columns:1fr} }
+.g-4v img{aspect-ratio:4/5;object-fit:cover;object-position:top}
