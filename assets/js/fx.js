@@ -12,7 +12,7 @@
   });
 
   // 스크롤하면 아래에서 떠오르는 요소
-  var sel = '.sec-head, .filters, .card, .ab-hero, .ab-row, .ab-block header, .kit li, .awd li, .foot-wrap h2, .contact, .p-sec, .key';
+  var sel = '.sec-head, .filters, .card, .ab-hero, .ab-row, .career, .skills li, .ab-block header, .kit li, .awd li, .foot-wrap h2, .contact, .p-sec, .key';
   var items = document.querySelectorAll(sel);
   items.forEach(function (el) {
     el.classList.add('rv');
