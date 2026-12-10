@@ -565,3 +565,6 @@ img{display:block;max-width:100%}
 .lang-en .hero h1{font-size:clamp(40px,6.4vw,104px);letter-spacing:-.04em}
 .hero h1{min-height:calc(3 * 1.14em)}
 @media (min-width:601px){.hero h1 .ln{white-space:nowrap}}
+.p-hero h1{text-wrap:wrap}
+.p-hero h1 br{display:block}
+@media (max-width:600px){.p-hero h1 br{display:none}}
