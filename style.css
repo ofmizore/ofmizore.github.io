@@ -561,3 +561,7 @@ img{display:block;max-width:100%}
 .blk li{font-size:16.5px;line-height:1.75;max-width:34em;margin-bottom:12px}
 .blk h3{word-break:keep-all;text-wrap:balance}
 .p-hero h1{word-break:keep-all;text-wrap:balance}
+/* same hero size in KO and EN */
+.lang-en .hero h1{font-size:clamp(40px,6.4vw,104px);letter-spacing:-.04em}
+.hero h1{min-height:calc(3 * 1.14em)}
+@media (min-width:601px){.hero h1 .ln{white-space:nowrap}}
