@@ -482,3 +482,5 @@ img{display:block;max-width:100%}
 .ab-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,64px)}
 .ab-pair .tl{grid-template-columns:130px 1fr;gap:16px}
 @media (max-width:900px){.ab-pair{grid-template-columns:1fr;gap:0}}
+.thumb.logo{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.thumb.logo img{max-height:40%}
