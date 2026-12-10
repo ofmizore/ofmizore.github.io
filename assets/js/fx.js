@@ -5,14 +5,14 @@
   d.classList.add('fx');
 
   // About 소개 문장: 단어별로 나눠 차례로 진하게
-  document.querySelectorAll('.about-intro p').forEach(function (p) {
+  document.querySelectorAll('.ab-lede').forEach(function (p) {
     var words = p.textContent.trim().split(/\s+/);
     p.innerHTML = words.map(function (w, i) { return '<span class="w" style="--i:' + i + '">' + w + '</span>'; }).join(' ');
     p.classList.add('words');
   });
 
   // 스크롤하면 아래에서 떠오르는 요소
-  var sel = '.sec-head, .filters, .card, .about-intro, .cv > h4, .cv > ul, .foot-wrap h2, .contact, .p-sec, .key';
+  var sel = '.sec-head, .filters, .card, .ab-hero, .ab-row, .ab-block header, .kit li, .awd li, .foot-wrap h2, .contact, .p-sec, .key';
   var items = document.querySelectorAll(sel);
   items.forEach(function (el) {
     el.classList.add('rv');
@@ -27,5 +27,5 @@
     });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
   items.forEach(function (el) { io.observe(el); });
-  document.querySelectorAll('.about-intro p.words').forEach(function (p) { io.observe(p); });
+  document.querySelectorAll('.ab-lede.words').forEach(function (p) { io.observe(p); });
 })();
