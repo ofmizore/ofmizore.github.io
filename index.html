@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 
@@ -25,7 +25,7 @@
 </nav>
 
 <header class="hero" id="top">
-  <h1>고객의 선택 이유를 찾아<br>설득의 근거로 만드는<br><span class="soft">신예원입니다.</span></h1>
+  <h1><span class="ln">고객의 <span class="sel" data-t="선택 이유">선택 이유<span class="caret" aria-hidden="true"></span></span>를 찾아</span><span class="ln">설득의 근거로 만드는</span><span class="ln soft">신예원입니다.</span></h1>
   <div class="hero-meta">
     <div><b>FOCUS</b>마케팅 전략 / 콘텐츠 기획</div>
     <div><b>STUDY</b>동국대학교 일본학 / 문화기획</div>
@@ -49,7 +49,7 @@
   <div class="grid">
     <a class="card" href="work/saero.html" data-f="pt">
       <span class="tab">01 <em>/ 2026</em></span>
-      <div class="thumb"><img src="assets/thumb/saero.jpg" alt="" loading="lazy"></div>
+      <div class="thumb"><span class="view" aria-hidden="true">VIEW PROJECT →</span><img src="assets/thumb/saero.jpg" alt="" loading="lazy"></div>
       <div class="card-body">
         <p class="card-theme">경쟁 PT</p>
         <p class="card-client">롯데칠성음료</p>
@@ -60,7 +60,7 @@
 
     <a class="card" href="work/harukong.html" data-f="content">
       <span class="tab">02 <em>/ 2026</em></span>
-      <div class="thumb dark"><img src="assets/thumb/harukong.jpg" alt="" loading="lazy"></div>
+      <div class="thumb dark"><span class="view" aria-hidden="true">VIEW PROJECT →</span><img src="assets/thumb/harukong.jpg" alt="" loading="lazy"></div>
       <div class="card-body">
         <p class="card-theme">콘텐츠</p>
         <p class="card-client">하루콩</p>
@@ -71,7 +71,7 @@
 
     <a class="card" href="work/bespoke.html" data-f="content">
       <span class="tab">03 <em>/ 2026</em></span>
-      <div class="thumb"><img src="assets/thumb/bespoke.jpg" alt="" loading="lazy"></div>
+      <div class="thumb"><span class="view" aria-hidden="true">VIEW PROJECT →</span><img src="assets/thumb/bespoke.jpg" alt="" loading="lazy"></div>
       <div class="card-body">
         <p class="card-theme">콘텐츠</p>
         <p class="card-client">삼성전자</p>
@@ -82,7 +82,7 @@
 
     <a class="card" href="work/nh.html" data-f="content">
       <span class="tab">04 <em>/ 2026</em></span>
-      <div class="thumb"><img src="assets/thumb/nh.jpg" alt="" loading="lazy"></div>
+      <div class="thumb"><span class="view" aria-hidden="true">VIEW PROJECT →</span><img src="assets/thumb/nh.jpg" alt="" loading="lazy"></div>
       <div class="card-body">
         <p class="card-theme">콘텐츠</p>
         <p class="card-client">농협경제지주</p>
@@ -93,7 +93,7 @@
 
     <a class="card" href="work/shinhan.html" data-f="pt">
       <span class="tab">05 <em>/ 2026</em></span>
-      <div class="thumb"><img src="assets/thumb/shinhan.jpg" alt="" loading="lazy"></div>
+      <div class="thumb"><span class="view" aria-hidden="true">VIEW PROJECT →</span><img src="assets/thumb/shinhan.jpg" alt="" loading="lazy"></div>
       <div class="card-body">
         <p class="card-theme">경쟁 PT</p>
         <p class="card-client">신한투자증권</p>
@@ -104,7 +104,7 @@
 
     <a class="card" href="work/callcenter.html" data-f="make">
       <span class="tab">06 <em>/ 2026</em></span>
-      <div class="thumb"><img src="assets/thumb/callcenter.jpg" alt="" loading="lazy"></div>
+      <div class="thumb"><span class="view" aria-hidden="true">VIEW PROJECT →</span><img src="assets/thumb/callcenter.jpg" alt="" loading="lazy"></div>
       <div class="card-body">
         <p class="card-theme">제작</p>
         <p class="card-client">ADFLASH 광고제</p>
@@ -171,6 +171,7 @@
 
 <footer class="foot-wrap">
   <h2>고객의 선택 이유를 찾아<br><span class="soft">설득의 근거로 만듭니다.</span></h2>
+  <div class="contact"><p class="kicker">CONTACT</p><a class="mail" href="mailto:shnyewon@gmail.com">메일 보내기 <small>shnyewon@gmail.com</small> <i aria-hidden="true">→</i></a></div>
   <div class="foot"><span>© 2026 SHIN YEWON</span><a href="#top">BACK TO TOP ↑</a></div>
 </footer>
 
@@ -184,5 +185,6 @@
     document.getElementById('count').textContent = n;
   }));
 </script>
+<script src="assets/js/fx.js?v=1"></script>
 </body>
 </html>
