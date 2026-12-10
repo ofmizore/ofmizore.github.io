@@ -11,6 +11,14 @@
     p.classList.add('words');
   });
 
+  // 메인 문장 드래그: Yewon 커서가 직접 끄는 것처럼
+  document.querySelectorAll('.hero .sel').forEach(function (s) {
+    var p = document.createElement('span');
+    p.className = 'ptr'; p.setAttribute('aria-hidden', 'true');
+    p.innerHTML = '<svg viewBox="0 0 16 20" width="18" height="22"><path d="M1 1v15.5l4.2-4 2.9 6.6 2.6-1.1-2.9-6.5H14z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg><b>Yewon</b>';
+    s.appendChild(p);
+  });
+
   // 스크롤하면 아래에서 떠오르는 요소
   var sel = '.sec-head, .filters, .card, .ab-hero, .ab-row, .career, .skills li, .ab-block header, .kit li, .awd li, .foot-wrap h2, .contact, .p-sec, .key';
   var items = document.querySelectorAll(sel);

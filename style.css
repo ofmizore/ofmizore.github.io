@@ -501,3 +501,14 @@ img{display:block;max-width:100%}
 .ab-list .tl h4 a span{opacity:.4}
 .thumb.logo img{mix-blend-mode:multiply}
 .thumb.logo.logo-fill img{width:auto;height:100%;max-height:none;mix-blend-mode:normal}
+
+/* ===== Yewon cursor on hero drag ===== */
+.ptr{display:none}
+.fx .hero .ptr{display:flex;align-items:flex-start;gap:2px;position:absolute;left:0;top:88%;font:600 14px/1 var(--latin);letter-spacing:0;pointer-events:none;z-index:3;opacity:0;
+  animation:ptr-in .35s .95s ease-out forwards,ptr-drag .95s 1.35s cubic-bezier(.65,0,.35,1) forwards,ptr-out .5s 3.6s ease forwards}
+.ptr svg{flex:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+.ptr b{margin-top:16px;padding:5px 10px;border-radius:999px;background:#8a8a8a;color:#fff;font-weight:600;white-space:nowrap}
+@keyframes ptr-in{from{opacity:0;transform:translate(-18px,14px)}to{opacity:1;transform:none}}
+@keyframes ptr-drag{to{left:100%}}
+@keyframes ptr-out{to{opacity:0;transform:translate(10px,8px)}}
+@media (max-width:600px){.fx .hero .ptr{font-size:12px}.ptr svg{width:14px;height:18px}.ptr b{margin-top:12px;padding:4px 8px}}
