@@ -557,3 +557,4 @@ img{display:block;max-width:100%}
 .pager small{color:#999}
 .lang-en .hero h1{font-size:clamp(30px,4.3vw,72px);letter-spacing:-.03em}
 @media (min-width:901px){.lang-en .hero h1 .ln{white-space:nowrap}}
+.fx .hero .ptr{animation:ptr-in .35s .95s ease-out forwards,ptr-drag .95s 1.35s cubic-bezier(.65,0,.35,1) forwards,ptr-out .6s 3.1s ease forwards}
