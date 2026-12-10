@@ -568,3 +568,4 @@ img{display:block;max-width:100%}
 .p-hero h1{text-wrap:wrap}
 .p-hero h1 br{display:block}
 @media (max-width:600px){.p-hero h1 br{display:none}}
+@media (min-width:901px){.p-hero{grid-template-columns:minmax(0,6fr) minmax(0,6fr)}.p-hero h1{font-size:clamp(24px,2.5vw,40px)}}
