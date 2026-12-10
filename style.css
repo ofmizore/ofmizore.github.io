@@ -531,3 +531,27 @@ img{display:block;max-width:100%}
 .ptr svg{width:24px;height:30px}
 .ptr b{margin:26px 0 0 0;padding:7px 14px;background:#0b0b0f;color:#fff;font-size:16px;font-weight:700;border:1.5px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.45)}
 @media (max-width:600px){.fx .hero .ptr{font-size:13px}.ptr svg{width:16px;height:20px}.ptr b{margin-top:16px;padding:5px 10px;font-size:13px}}
+
+/* ===== Project pages: calm Pretendard type (ref leche) ===== */
+.p-hero,.p-sec{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;color:#191919}
+.p-hero{color:var(--on,#191919)}
+.p-hero .no{font-family:inherit;font-weight:700;letter-spacing:-.04em}
+.p-hero .client{font-size:14px;font-weight:500;opacity:.6}
+.p-hero h1{font-size:clamp(28px,3.2vw,46px);font-weight:700;line-height:1.25;letter-spacing:-.03em}
+.p-hero .ov{font-size:17px;line-height:1.8;opacity:.8}
+.p-hero dt{font-family:inherit;font-size:12px;font-weight:500;letter-spacing:0;opacity:.55}
+.p-hero dd{font-size:15px;font-weight:500}
+.p-label{border-bottom:1px solid #e5e5e5;flex-direction:column;align-items:flex-start;gap:6px}
+.p-label b{font-family:inherit;font-size:13px;font-weight:500;letter-spacing:0;color:#999;text-transform:none}
+.p-label b::after{content:none}
+.p-label span{font-size:22px;font-weight:600;color:#191919;letter-spacing:-.015em;padding:0}
+.blk h3{font-size:22px;font-weight:600;letter-spacing:-.015em;line-height:1.45;color:#191919}
+.blk h4{font-family:inherit;font-size:13px;font-weight:500;letter-spacing:0;color:#999}
+.blk li{font-size:17px;line-height:1.8;color:#191919}
+.blk li::before{background:#999;top:.9em}
+.g figcaption{font-size:13px;color:#999}
+.p-stats b{font-family:inherit;font-weight:700;color:#191919}
+.p-stats span{font-size:13px;color:#999}
+.role b{font-size:15px;font-weight:600;color:#191919}
+.role p{font-size:15px;color:#666;line-height:1.7}
+.pager small{color:#999}
