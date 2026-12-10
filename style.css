@@ -555,3 +555,5 @@ img{display:block;max-width:100%}
 .role b{font-size:15px;font-weight:600;color:#191919}
 .role p{font-size:15px;color:#666;line-height:1.7}
 .pager small{color:#999}
+.lang-en .hero h1{font-size:clamp(30px,4.3vw,72px);letter-spacing:-.03em}
+@media (min-width:901px){.lang-en .hero h1 .ln{white-space:nowrap}}
