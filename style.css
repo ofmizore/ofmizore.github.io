@@ -499,3 +499,5 @@ img{display:block;max-width:100%}
 .ab-list .tl h4 a{color:inherit;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s}
 .ab-list .tl h4 a:hover{background-size:100% 1px}
 .ab-list .tl h4 a span{opacity:.4}
+.thumb.logo img{mix-blend-mode:multiply}
+.thumb.logo.logo-fill img{width:auto;height:100%;max-height:none;mix-blend-mode:normal}
