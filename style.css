@@ -424,3 +424,10 @@ img{display:block;max-width:100%}
   .skills{grid-template-columns:1fr}
   .skills li::after{display:none}
 }
+
+/* ===== top menu (Work / About, right) ===== */
+.nav ul{gap:clamp(18px,2.4vw,32px)}
+.nav ul a{font-family:var(--latin);font-size:15px;font-weight:600;letter-spacing:-.01em;opacity:.45;transition:opacity .25s}
+.nav ul a:hover,.nav ul a[aria-current="page"]{opacity:1}
+.nav ul a[aria-current="page"]{text-decoration:underline 1.5px;text-underline-offset:6px}
+.page-about .ab{padding-top:clamp(120px,16vw,200px)}
