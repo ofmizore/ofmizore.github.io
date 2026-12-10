@@ -512,3 +512,9 @@ img{display:block;max-width:100%}
 @keyframes ptr-drag{to{left:100%}}
 @keyframes ptr-out{to{opacity:0;transform:translate(10px,8px)}}
 @media (max-width:600px){.fx .hero .ptr{font-size:12px}.ptr svg{width:14px;height:18px}.ptr b{margin-top:12px;padding:4px 8px}}
+.thumb.logo.logo-fill img{height:64%}
+/* ===== Letter rise (About titles) ===== */
+.lt-anim .wd{display:inline-block;white-space:nowrap}
+.lt-anim .lt{display:inline-block;transform-origin:0 100%}
+.fx .lt-anim .lt{opacity:0;transform:translateY(.55em) rotate(14deg)}
+.fx .lt-anim.in .lt{opacity:1;transform:none;transition:transform 1s cubic-bezier(.2,.9,.25,1),opacity .5s ease-out;transition-delay:calc(var(--i) * 32ms)}

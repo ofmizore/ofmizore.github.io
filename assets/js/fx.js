@@ -11,6 +11,16 @@
     p.classList.add('words');
   });
 
+  // About 제목: 글자가 하나씩 기울어진 채 올라옴
+  var lts = document.querySelectorAll('.ab-hero h2, .ab-block h3');
+  lts.forEach(function (h) {
+    var i = 0;
+    h.innerHTML = h.textContent.trim().split(' ').map(function (w) {
+      return '<span class="wd">' + w.split('').map(function (c) { return '<span class="lt" style="--i:' + (i++) + '">' + c + '</span>'; }).join('') + '</span>';
+    }).join(' ');
+    h.classList.add('lt-anim');
+  });
+
   // 메인 문장 드래그: Yewon 커서가 직접 끄는 것처럼
   document.querySelectorAll('.hero .sel').forEach(function (s) {
     var p = document.createElement('span');
@@ -36,4 +46,5 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
   items.forEach(function (el) { io.observe(el); });
   document.querySelectorAll('.ab-lede.words').forEach(function (p) { io.observe(p); });
+  lts.forEach(function (h) { io.observe(h); });
 })();
